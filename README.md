@@ -15,7 +15,7 @@ Currently focused on:
 
 ## Highlights
 
-🏆 Winner – 2026 Company-Wide AI Automathon (70 participants)
+Placed in two InvoiceCloud AI innovation challenges (2026)
 
 🤖 Built 15+ AI-powered applications and productivity tools
 
@@ -105,6 +105,9 @@ My focus is helping organizations accelerate delivery, reduce operational fricti
 
 LinkedIn:
 https://www.linkedin.com/in/johndavidmitchell/
+
+Portfolio:
+https://johndavidmitchell.vercel.app
 
 GitHub:
 https://github.com/jmizzo29
