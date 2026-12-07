@@ -4,16 +4,10 @@
   "installCommand": "",
   "outputDirectory": "public",
   "cleanUrls": true,
-  "redirects": [
-    {
-      "source": "/resume",
-      "destination": "/John_David_Mitchell_Resume.pdf",
-      "permanent": true
-    },
+  "rewrites": [
     {
       "source": "/resume/",
-      "destination": "/John_David_Mitchell_Resume.pdf",
-      "permanent": true
+      "destination": "/resume.html"
     }
   ]
 }
