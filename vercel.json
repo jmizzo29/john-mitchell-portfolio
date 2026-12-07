@@ -1,1 +1,19 @@
-{ "framework": null, "buildCommand": "", "installCommand": "", "outputDirectory": "public", "cleanUrls": true }
+{
+  "framework": null,
+  "buildCommand": "",
+  "installCommand": "",
+  "outputDirectory": "public",
+  "cleanUrls": true,
+  "redirects": [
+    {
+      "source": "/resume",
+      "destination": "/John_David_Mitchell_Resume.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/resume/",
+      "destination": "/John_David_Mitchell_Resume.pdf",
+      "permanent": true
+    }
+  ]
+}
